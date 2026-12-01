@@ -1,0 +1,40 @@
+{
+  "verified_at": "2026-12-01T11:06:48.364454+00:00",
+  "prometheus_url": "http://127.0.0.1:9090",
+  "grafana_url": "http://127.0.0.1:3000",
+  "metrics_evaluated_at": "2026-12-01T11:06:48.322965+00:00",
+  "targets": [
+    {
+      "job": "flask-api",
+      "instance": "app:8000",
+      "health": "up"
+    },
+    {
+      "job": "redis",
+      "instance": "redis-exp:9121",
+      "health": "up"
+    }
+  ],
+  "grafana_version": "12.4.13",
+  "datasource": {
+    "uid": "lab3-prometheus",
+    "health": "OK"
+  },
+  "dashboard": {
+    "uid": "assignment-red",
+    "title": "Assignment3 RED",
+    "panel_count": 4
+  },
+  "metrics": {
+    "request_rate_rps": 1.5518151064027892,
+    "server_error_percent": 9.999999999999998,
+    "p95_latency_ms": 1249.9999999999995,
+    "p99_latency_ms": 1450.0000000000002
+  },
+  "alert": {
+    "name": "ApiP95High",
+    "health": "ok",
+    "hold_seconds": 300,
+    "state": "pending"
+  }
+}
