@@ -1,5 +1,3 @@
-"""Flask API for the CI/CD exercise."""
-
 from flask import Flask, jsonify
 
 
