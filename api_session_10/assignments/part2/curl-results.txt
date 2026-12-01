@@ -1,0 +1,17 @@
+Assignment part 2 curl evidence - 2026-12-01T18:14:58.0315950+07:00
+PASS missing JWT -> HTTP 401
+PASS header content-security-policy: default-src 'self'; object-src 'none'
+PASS header x-content-type-options: nosniff
+PASS header x-frame-options: SAMEORIGIN
+PASS invalid JWT -> HTTP 401
+PASS student authenticated; token and credential values omitted
+PASS create item -> HTTP 201
+PASS list items -> HTTP 200
+PASS read item -> HTTP 200
+PASS update item -> HTTP 200
+PASS input validation -> HTTP 400
+PASS delete item -> HTTP 204
+PASS deleted item absent -> HTTP 404
+PASS POST requests 1-5 within quota (including validation request)
+PASS POST request 6 rate limited -> HTTP 429
+PASS all four protections: authentication, security headers, input validation, rate limit

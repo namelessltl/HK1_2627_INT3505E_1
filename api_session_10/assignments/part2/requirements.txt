@@ -1,0 +1,6 @@
+Flask>=3.0,<4
+Flask-Talisman==1.1.0
+Flask-Limiter[redis]==4.1.1
+PyJWT==2.15.1
+cryptography>=44
+pytest>=8,<10
