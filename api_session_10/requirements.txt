@@ -5,3 +5,4 @@ flask-talisman==1.1.0
 flask-limiter[redis]==4.1.1
 pyjwt==2.15.1
 cryptography>=44
+prometheus-flask-exporter==0.23.2
