@@ -10,3 +10,7 @@
 ### bulid docker
 
 ![](<build docker.png>)
+
+### cicd
+
+![](<cicd.png>)
