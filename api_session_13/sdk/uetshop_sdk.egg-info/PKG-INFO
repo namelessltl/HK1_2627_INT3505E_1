@@ -1,0 +1,31 @@
+Metadata-Version: 2.4
+Name: uetshop-sdk
+Version: 0.1.0
+Summary: Python SDK for UetShop API with exponential backoff retry
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: requests>=2.28
+
+# uetshop-sdk
+
+Python SDK chính thức cho UetShop API (Lab 2 — Developer Experience).
+
+## Cài đặt
+
+```bash
+pip install -e ./sdk
+```
+
+## Quickstart
+
+```python
+from uetshop_sdk import UetShopClient, APIError
+
+client = UetShopClient(api_key="sk_test_demo123")
+print(client.pricing())
+
+try:
+    print(client.usage("c1", tier="free"))
+except APIError as e:
+    print(f"Error [{e.code}] ({e.status}): {e.message}")
+```
